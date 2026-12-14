@@ -3702,40 +3702,6 @@
       "descriptionEn": "Guarantee"
     }
   },
-  "BankIndex": {
-    "post": {
-      "descriptionNl": "Registratie bankkoppeling",
-      "url": "Financi\u00EBle Inrichting#post-/connectors/BankIndex",
-      "descriptionEn": "Banking link registration"
-    },
-    "put": {
-      "descriptionNl": "Registratie bankkoppeling",
-      "url": "Financi\u00EBle Inrichting#put-/connectors/BankIndex",
-      "descriptionEn": "Banking link registration"
-    },
-    "delete": {
-      "descriptionNl": "Registratie bankkoppeling",
-      "url": "Financi\u00EBle Inrichting#delete-/connectors/BankIndex/AfasKnBankIndex/@BankType/-BankType-",
-      "descriptionEn": "Banking link registration"
-    }
-  },
-  "KnDocSigning": {
-    "post": {
-      "descriptionNl": "AFAS Signing Service",
-      "url": "Financi\u00EBle Inrichting#post-/connectors/KnDocSigning",
-      "descriptionEn": "AFAS Signing Service"
-    },
-    "put": {
-      "descriptionNl": "AFAS Signing Service",
-      "url": "Financi\u00EBle Inrichting#put-/connectors/KnDocSigning",
-      "descriptionEn": "AFAS Signing Service"
-    },
-    "delete": {
-      "descriptionNl": "AFAS Signing Service",
-      "url": "Financi\u00EBle Inrichting#delete-/connectors/KnDocSigning/KnSignLog/@ClIp/-ClIp-",
-      "descriptionEn": "AFAS Signing Service"
-    }
-  },
   "HrQuestionToHrInSite": {
     "post": {
       "descriptionNl": "Vraag aan HR InSite",

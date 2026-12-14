@@ -1,6 +1,6 @@
 ---
 author: EZW
-date: 2026-11-17
+date: 2026-12-14
 tags: Profit9, GetConnector, UpdateConnector, Integration, Configuration
 title: New in Profit 9
 ---
@@ -107,12 +107,7 @@ No changes for this release.
 
 ## Financiële Inrichting Specification
 
-### All changes
-
-| Connector | Description | Operation |
-| --- | --- | --- |
-| BankIndex | endpoint added | [POST](https://docs.afas.help/apidoc/nl/Financi%C3%ABle%20Inrichting#post-/connectors/BankIndex), [PUT](https://docs.afas.help/apidoc/nl/Financi%C3%ABle%20Inrichting#put-/connectors/BankIndex), [DELETE](https://docs.afas.help/apidoc/nl/Financi%C3%ABle%20Inrichting#delete-/connectors/BankIndex/AfasKnBankIndex/@BankType/-BankType-) |
-| KnDocSigning | endpoint added | [POST](https://docs.afas.help/apidoc/nl/Financi%C3%ABle%20Inrichting#post-/connectors/KnDocSigning), [PUT](https://docs.afas.help/apidoc/nl/Financi%C3%ABle%20Inrichting#put-/connectors/KnDocSigning), [DELETE](https://docs.afas.help/apidoc/nl/Financi%C3%ABle%20Inrichting#delete-/connectors/KnDocSigning/KnSignLog/@ClIp/-ClIp-) |
+No changes for this release.
 
 ## Fiscaal Specification
 
