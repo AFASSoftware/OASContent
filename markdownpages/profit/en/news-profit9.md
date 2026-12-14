@@ -1,6 +1,6 @@
 ---
 author: EZW
-date: 2026-11-17
+date: 2026-12-14
 tags: Profit9, GetConnector, UpdateConnector, Integration, Configuration
 title: New in Profit 9
 ---
